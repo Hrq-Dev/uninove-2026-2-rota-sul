@@ -14,7 +14,9 @@ semestre.
 | Evitar remessa duplicada para o mesmo pedido | Verificar se o pedido já tem remessa antes de criar outra, com restrição de unicidade no banco (idempotência) | padrão de projeto | Cliques repetidos e reenvios acontecem, e uma duplicata despacharia a mesma compra duas vezes. |
 | Paginar em memória a consulta de ocorrências que o atendente faz ao telefone | Percorrer a lista carregada com um objeto que guarda a posição e entrega um bloco por vez (Iterator) | padrão de projeto | O atendente vê poucos registros de cada vez e avança rápido, sem refazer a consulta. |
 | Variar o cálculo de frete conforme o parceiro, sem espalhar condicionais | Uma interface de cálculo com uma implementação para cada parceiro (Strategy) | padrão de projeto | Mudar um parceiro afeta só a classe dele, com pouco risco de quebrar os demais. |
-| Padronizar a criação de uma Remessa a partir de um Pedido | Um único método que recebe o Pedido, valida e devolve a Remessa preenchida (Factory Method estático) | padrão de projeto | As regras ficam em um só lugar, evitando remessas incompletas criadas de formas diferentes. |
+| Padronizar a criação de uma Remessa a partir de um Pedido | Um único método que recebe o Pedido, valida e devolve a Remessa preenchida
+| Organizar a colaboração entre os atores e os parceiros | Arquitetura híbrida: servidor central e integração assíncrona com parceiros | padrão de projeto | Mantém os dados consistentes no centro sem que a falha de um parceiro impeça o registro de pedidos. |
+(Factory Method estático) | padrão de projeto | As regras ficam em um só lugar, evitando remessas incompletas criadas de formas diferentes. |
 
 ## Nota de rastreabilidade
 
