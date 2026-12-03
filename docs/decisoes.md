@@ -1,0 +1,23 @@
+# Decisões técnicas da Rota Sul
+
+Este arquivo registra as escolhas de framework e de padrão de projeto do
+sistema, com a justificativa de cada uma. É atualizado ao longo do
+semestre.
+
+| Problema | Escolha | Tipo | Justificativa |
+|---|---|---|---|
+| Estruturar a aplicação e gerenciar o ciclo de vida dos objetos | Spring Boot | framework | Cria e conecta os objetos e configura o servidor sozinho, poupando-nos de escrever e manter esse código repetitivo. |
+| Expor operações para outros sistemas por HTTP | Spring Web MVC | framework | Direciona as requisições e converte JSON em objetos Java, trabalho que à mão seria repetido em cada operação. |
+| Gravar e ler dados relacionais sem escrever SQL na mão | Spring Data JPA | framework | Gera as consultas comuns e transforma linhas em objetos, eliminando o código manual de conexão e leitura de resultados. |
+| Gerar as telas do portal no servidor | Thymeleaf | framework | Mantém o HTML separado do Java, evitando montar páginas juntando pedaços de texto no código. |
+| Escrever testes automatizados | JUnit 5 | framework | Encontra, executa e relata os testes de forma padronizada, sem precisarmos criar nossa própria ferramenta de teste. |
+| Evitar remessa duplicada para o mesmo pedido | Verificar se o pedido já tem remessa antes de criar outra, com restrição de unicidade no banco (idempotência) | padrão de projeto | Cliques repetidos e reenvios acontecem, e uma duplicata despacharia a mesma compra duas vezes. |
+| Paginar em memória a consulta de ocorrências que o atendente faz ao telefone | Percorrer a lista carregada com um objeto que guarda a posição e entrega um bloco por vez (Iterator) | padrão de projeto | O atendente vê poucos registros de cada vez e avança rápido, sem refazer a consulta. |
+| Variar o cálculo de frete conforme o parceiro, sem espalhar condicionais | Uma interface de cálculo com uma implementação para cada parceiro (Strategy) | padrão de projeto | Mudar um parceiro afeta só a classe dele, com pouco risco de quebrar os demais. |
+| Padronizar a criação de uma Remessa a partir de um Pedido | Um único método que recebe o Pedido, valida e devolve a Remessa preenchida (Factory Method estático) | padrão de projeto | As regras ficam em um só lugar, evitando remessas incompletas criadas de formas diferentes. |
+
+## Nota de rastreabilidade
+
+Registro de 03/12/2026. As quatro linhas de padrão de projeto ainda são
+hipóteses e serão revisadas na Aula 11. As linhas de persistência e de
+telas serão revisitadas quando a disciplina chegar a esses capítulos.
