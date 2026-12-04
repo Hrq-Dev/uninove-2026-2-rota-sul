@@ -24,3 +24,6 @@ semestre.
 Registro de 03/12/2026. As quatro linhas de padrão de projeto ainda são
 hipóteses e serão revisadas na Aula 11. As linhas de persistência e de
 telas serão revisitadas quando a disciplina chegar a esses capítulos.
+## Aula 06 - saida do GET /pedidos
+
+[{"id":1,"cliente":"Lojista Ana","descricao":"Duas caixas de pecas automotivas","situacao":"RECEBIDO"},{"id":2,"cliente":"Lojista Ana","descricao":"Duas caixas de pecas automotivas","situacao":"RECEBIDO"}]
