@@ -17,6 +17,7 @@ semestre.
 | Padronizar a criação de uma Remessa a partir de um Pedido | Um único método que recebe o Pedido, valida e devolve a Remessa preenchida
 | Organizar a colaboração entre os atores e os parceiros | Arquitetura híbrida: servidor central e integração assíncrona com parceiros | padrão de projeto | Mantém os dados consistentes no centro sem que a falha de um parceiro impeça o registro de pedidos. |
 (Factory Method estático) | padrão de projeto | As regras ficam em um só lugar, evitando remessas incompletas criadas de formas diferentes. |
+| Organizar o código em pacotes | br.uni9.rotasul.contexto.camada | padrão de projeto | Separa pedido, expedição e rastreamento, e a dependência de web para service e de service para repository impede que o acesso a dados dependa das telas. |
 
 ## Nota de rastreabilidade
 

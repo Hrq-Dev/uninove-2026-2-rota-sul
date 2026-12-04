@@ -1,0 +1,59 @@
+@startuml
+title Pacotes da Rota Sul
+package "br.uni9.rotasul" {
+  package "pedido" {
+    package "pedido.web" as pw {
+      class PedidoController
+    }
+    package "pedido.service" as ps {
+      class PedidoService
+    }
+    package "pedido.repository" as pr {
+      interface PedidoRepository
+    }
+    package "pedido.domain" as pd {
+      class Pedido
+    }
+  }
+  package "expedicao" {
+    package "expedicao.web" as ew {
+      class RemessaController
+    }
+    package "expedicao.service" as es {
+      class RemessaService
+    }
+    package "expedicao.repository" as er {
+      interface RemessaRepository
+    }
+    package "expedicao.domain" as ed {
+      class Remessa
+    }
+  }
+  package "rastreamento" {
+    package "rastreamento.web" as rw {
+      class OcorrenciaController
+    }
+    package "rastreamento.service" as rs {
+      class OcorrenciaService
+    }
+    package "rastreamento.repository" as rr {
+      interface OcorrenciaRepository
+    }
+    package "rastreamento.domain" as rd {
+      class Ocorrencia
+    }
+  }
+}
+pw ..> ps
+ps ..> pr
+ps ..> pd
+pr ..> pd
+ew ..> es
+es ..> er
+es ..> ed
+er ..> ed
+rw ..> rs
+rs ..> rr
+rs ..> rd
+rr ..> rd
+@enduml
