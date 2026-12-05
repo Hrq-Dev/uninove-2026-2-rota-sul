@@ -18,6 +18,7 @@ semestre.
 | Organizar a colaboração entre os atores e os parceiros | Arquitetura híbrida: servidor central e integração assíncrona com parceiros | padrão de projeto | Mantém os dados consistentes no centro sem que a falha de um parceiro impeça o registro de pedidos. |
 (Factory Method estático) | padrão de projeto | As regras ficam em um só lugar, evitando remessas incompletas criadas de formas diferentes. |
 | Organizar o código em pacotes | br.uni9.rotasul.contexto.camada | padrão de projeto | Separa pedido, expedição e rastreamento, e a dependência de web para service e de service para repository impede que o acesso a dados dependa das telas. |
+| Trocar a regra de registro de pedido sem alterar o controlador | Interface PedidoService com duas implementações escolhidas por perfil do Spring | padrão de projeto | O controlador depende só da Descrição de Serviço, e cada Provedor pode ser trocado por configuração sem mudar quem o consome. |
 
 ## Nota de rastreabilidade
 
@@ -27,3 +28,7 @@ telas serão revisitadas quando a disciplina chegar a esses capítulos.
 ## Aula 06 - saida do GET /pedidos
 
 [{"id":1,"cliente":"Lojista Ana","descricao":"Duas caixas de pecas automotivas","situacao":"RECEBIDO"},{"id":2,"cliente":"Lojista Ana","descricao":"Duas caixas de pecas automotivas","situacao":"RECEBIDO"}]
+
+## Aula 07: troca de perfil
+
+POST de LOJISTA-BLOQUEADO no perfil risco: HTTP 500. No perfil padrao: HTTP 201.
