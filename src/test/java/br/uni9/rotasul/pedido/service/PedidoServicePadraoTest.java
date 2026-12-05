@@ -20,7 +20,7 @@ class PedidoServicePadraoTest {
 
     @Test
     void registraPedidoValidoEApareceNaListagem() {
-        Pedido pedido = new Pedido("Lojista Ana", "Duas caixas de peças automotivas");
+        Pedido pedido = new Pedido("Lojista Ana", "Duas caixas de peças automotivas", "PRINCIPAL");
 
         pedidoService.registrar(pedido);
 
@@ -36,7 +36,7 @@ class PedidoServicePadraoTest {
 
     @Test
     void recusaPedidoSemClienteInformado() {
-        Pedido pedido = new Pedido("", "Pedido sem cliente");
+        Pedido pedido = new Pedido("", "Pedido sem cliente", "PRINCIPAL");
 
         assertThatThrownBy(() -> pedidoService.registrar(pedido))
                 .isInstanceOf(IllegalArgumentException.class)

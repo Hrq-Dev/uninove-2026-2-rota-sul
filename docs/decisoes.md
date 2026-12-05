@@ -22,6 +22,8 @@ semestre.
 | Empacotar e executar a aplicação | Spring Boot com JAR executável, sem WAR | framework | O Tomcat vai dentro do arquivo, então basta Java 21 para executar, sem administrar um servidor de aplicações à parte. |
 | Entregar a mesma remessa em JSON e em XML | Spring Web MVC com negociação de conteúdo pelo cabeçalho Accept | framework | Um recurso mantém uma única URI, e o framework escolhe o formato sem duplicar o endpoint. |
 | Integrar com o parceiro legado sem ter um parceiro real | Spring Web Services, com parceiro SOAP simulado no próprio fork a partir do XSD | framework | Gera o WSDL e trata o envelope SOAP, e o mesmo cliente serviria a um parceiro real mudando apenas o endereço. |
+| Calcular o frete conforme a região do pedido | Strategy, com uma classe para cada forma de cálculo | padrão de projeto | A fórmula varia em tempo de execução entre frota própria e parceiro, e cada uma pode mudar sem mexer na outra. |
+| Criar ocorrências de tipos diferentes | Factory Method, com um criador para cada tipo de ocorrência | padrão de projeto | A validação comum fica em um só lugar, e quem atende a ligação não precisa conhecer as subclasses de Ocorrencia. |
 
 ## Nota de rastreabilidade
 
