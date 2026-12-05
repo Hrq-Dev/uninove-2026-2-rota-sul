@@ -26,6 +26,9 @@ class RemessaControllerTest {
     @MockBean
     private RemessaService remessaService;
 
+    @MockBean
+    private br.uni9.rotasul.parceiro.client.ParceiroClient parceiroClient;
+
     @Test
     void respondeEmJsonQuandoOAcceptPedeJson() throws Exception {
         verificar(MediaType.APPLICATION_JSON);
