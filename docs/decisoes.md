@@ -19,6 +19,7 @@ semestre.
 (Factory Method estático) | padrão de projeto | As regras ficam em um só lugar, evitando remessas incompletas criadas de formas diferentes. |
 | Organizar o código em pacotes | br.uni9.rotasul.contexto.camada | padrão de projeto | Separa pedido, expedição e rastreamento, e a dependência de web para service e de service para repository impede que o acesso a dados dependa das telas. |
 | Trocar a regra de registro de pedido sem alterar o controlador | Interface PedidoService com duas implementações escolhidas por perfil do Spring | padrão de projeto | O controlador depende só da Descrição de Serviço, e cada Provedor pode ser trocado por configuração sem mudar quem o consome. |
+| Empacotar e executar a aplicação | Spring Boot com JAR executável, sem WAR | framework | O Tomcat vai dentro do arquivo, então basta Java 21 para executar, sem administrar um servidor de aplicações à parte. |
 
 ## Nota de rastreabilidade
 
