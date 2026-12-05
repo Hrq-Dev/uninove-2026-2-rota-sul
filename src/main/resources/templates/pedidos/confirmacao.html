@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedido confirmado</title>
+</head>
+<body>
+
+<div th:replace="~{fragments/layout :: cabecalho(titulo='Pedido confirmado')}"></div>
+
+<p>Cliente: <span th:text="${pedido.cliente}">Nome do cliente</span></p>
+<p>Descricao: <span th:text="${pedido.descricao}">Descricao</span></p>
+<p>Frete calculado pela estrategia de <span th:text="${pedido.regiao}">REGIAO</span>:
+   R$ <span th:text="${frete}">0.00</span></p>
+
+<div th:replace="~{fragments/layout :: rodape}"></div>
+
+</body>
+</html>

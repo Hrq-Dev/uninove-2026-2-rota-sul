@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+
+<header th:fragment="cabecalho(titulo)">
+  <h1 th:text="${titulo}">Titulo da pagina</h1>
+  <nav>
+    <a href="/pedidos">Pedidos (API)</a>
+    <a href="/pedidos/novo">Novo pedido</a>
+  </nav>
+</header>
+
+<footer th:fragment="rodape">
+  <p>Painel interno da Rota Sul</p>
+</footer>
+
+</body>
+</html>

@@ -39,3 +39,7 @@ telas serão revisitadas quando a disciplina chegar a esses capítulos.
 POST de LOJISTA-BLOQUEADO no perfil risco: HTTP 500. No perfil padrao: HTTP 201.
 
 Notificação de ocorrência: configuração explícita por NotificacaoConfig em vez de @Profile direto em NotificadorDeOcorrenciaConsole e NotificadorDeOcorrenciaWebhookSimulado, para concentrar a decisão de ambiente num único lugar, legível sem abrir cada implementação.
+
+Camada de apresentacao: layout e fragments do Thymeleaf em vez de repetir cabecalho e rodape em cada pagina.
+
+Validacao de PedidoForm e responsabilidade da view; nao substitui a regra de PedidoServicePadrao, que continua recusando pedido sem cliente em qualquer porta de entrada.
