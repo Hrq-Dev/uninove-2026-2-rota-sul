@@ -9,7 +9,7 @@ import br.uni9.rotasul.pedido.domain.Pedido;
 import br.uni9.rotasul.pedido.repository.PedidoRepository;
 
 @Service
-@Profile("padrao")
+@Profile({"padrao", "dev", "prod"})
 public class PedidoServicePadrao implements PedidoService {
 
     private final PedidoRepository pedidoRepository;

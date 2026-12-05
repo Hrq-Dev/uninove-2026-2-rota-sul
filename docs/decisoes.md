@@ -37,3 +37,5 @@ telas serão revisitadas quando a disciplina chegar a esses capítulos.
 ## Aula 07: troca de perfil
 
 POST de LOJISTA-BLOQUEADO no perfil risco: HTTP 500. No perfil padrao: HTTP 201.
+
+Notificação de ocorrência: configuração explícita por NotificacaoConfig em vez de @Profile direto em NotificadorDeOcorrenciaConsole e NotificadorDeOcorrenciaWebhookSimulado, para concentrar a decisão de ambiente num único lugar, legível sem abrir cada implementação.
